@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Ranim ❤️</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    padding: 22px; font-family: Georgia, "Times New Roman", serif;
+    background: radial-gradient(circle at top, #fff6fa, #f8dce8 58%, #efc4d7);
+    color: #71384f;
+  }
+  .card {
+    width: min(100%, 430px); text-align: center; padding: 34px 24px;
+    border: 1px solid #f2c5d7; border-radius: 26px;
+    background: rgba(255,255,255,.88);
+    box-shadow: 0 18px 55px rgba(126, 55, 83, .16);
+  }
+  .flowers { font-size: 34px; letter-spacing: 8px; }
+  h1 { font-size: 34px; margin: 14px 0 8px; color: #b34e78; }
+  .sub { color: #9b6a7e; font-size: 15px; margin-bottom: 25px; }
+  button {
+    border: 0; border-radius: 999px; padding: 14px 25px;
+    background: #c65f88; color: white; font-size: 16px;
+    cursor: pointer; box-shadow: 0 7px 18px rgba(198,95,136,.25);
+  }
+  button:focus-visible { outline: 3px solid #71384f; outline-offset: 4px; }
+  .message {
+    display: none; margin-top: 25px; padding: 21px 18px;
+    border-radius: 18px; background: #fff4f8; line-height: 1.75;
+    animation: appear .5s ease;
+  }
+  .message.show { display: block; }
+  .signature { color: #b34e78; font-weight: bold; }
+  @keyframes appear { from {opacity:0; transform:translateY(8px)} to {opacity:1; transform:translateY(0)} }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="flowers">🌷 🌸 🌷</div>
+    <h1>For My Dearest Ranim</h1>
+    <p class="sub">A little something, made just for you 💗</p>
+    <button id="openBtn" type="button" aria-expanded="false">Open your letter 💌</button>
+    <section class="message" id="letter">
+      <p>My dear Ranim,</p>
+      <p>I just wanted to remind you how special you are. You bring a little more warmth and happiness into the world, and I hope this small surprise makes you smile.</p>
+      <p>If I ever made you feel unappreciated, I'm truly sorry. You deserve kindness, honesty, and beautiful moments.</p>
+      <p>May your days be as lovely as the flowers in this little card. 🌷</p>
+      <p class="signature">With love ❤️</p>
+    </section>
+    <p style="font-size:12px;color:#b18a9b;margin:25px 0 0">Made with care, just for Ranim</p>
+  </main>
+<script>
+  const button = document.getElementById('openBtn');
+  const letter = document.getElementById('letter');
+  button.addEventListener('click', () => {
+    const isOpen = letter.classList.toggle('show');
+    button.textContent = isOpen ? 'Close your letter 💗' : 'Open your letter 💌';
+    button.setAttribute('aria-expanded', String(isOpen));
+  });
+</script>
+</body>
+</html>
